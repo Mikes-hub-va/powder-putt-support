@@ -1,0 +1,42 @@
+name: Ask 4TR about Powder Putt
+description: Get help with a hole, report a bug or ask a general privacy question.
+title: "[Powder Putt] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a **public** thread. Keep full names, contact details, purchase records, identifiers and private screenshots out of your post. Never include passwords or access codes. A parent or guardian should post on behalf of younger players. For playing tips, see the [support guide](https://mikes-hub-va.github.io/powder-putt-support/).
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What do you need help with?
+      options:
+        - Putting or course rules
+        - Something is broken
+        - Scores or settings
+        - Accessibility
+        - General privacy question
+        - Other feedback
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Explain your question or the steps to repeat the problem. Mention the course and hole if relevant.
+      placeholder: On Pine Valley, hole 2, I tried to…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game and system versions, if known
+      description: Only include software versions and whether you play on an iPhone or iPad.
+      placeholder: Powder Putt 1.0 on iPadOS 26
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public issue
+      options:
+        - label: I have left out private information.
+          required: true
